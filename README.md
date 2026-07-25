@@ -48,7 +48,7 @@ Save, and it writes a verified snapshot into a project folder in your own
 Google Drive. To pick the project back up later, tell any AI:
 
 ```
-In my Google Drive, open the «project» folder inside PREP
+In my Google Drive, open the «project folder» inside PREP
 and read PREP.md.
 ```
 
